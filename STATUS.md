@@ -1,13 +1,13 @@
 # Sri Lanka source health
 
-Run timestamp: 2026-12-01T00:01:13+05:30 (Sri Lanka Time, UTC+05:30)
+Run timestamp: 2026-12-01T19:31:44+05:30 (Sri Lanka Time, UTC+05:30)
 
 Index: `https://raw.githubusercontent.com/dictationb1/srilanka-anantplay/main/index.json`
 
 - Catalog channels / published site cards: **69 / 69**.
 - Published IPTV entries in **each** playlist: **18** across **15** channels.
 - Published IPTV manifests verified this run: **11** across **9** channels.
-- Primary site HTTP 200 responses: **67/69**; not a live-video playback test.
+- Primary site HTTP 200 responses: **68/69**; not a live-video playback test.
 - Unique probe targets by kind, URL and Referer: **200**.
 - Total direct IPTV channels in the **IPTV tab**: **15** (`srilanka_category.m3u` / `srilanka_language.m3u`).
 - Total official live TV channels in the **Home / Live Sites tab**: **69** (`srilanka_sites.json`).
@@ -44,11 +44,11 @@ Results reflect the probing network only. HTTP 403/451 can indicate geo or other
 |---|---:|---:|---:|---:|---:|---:|
 | raw | 5 | 5 | 0 | 0 | 0 | 0 |
 | stream | 21 | 11 | 1 | 1 | 0 | 8 |
-| site | 109 | 103 | 2 | 0 | 0 | 4 |
+| site | 109 | 105 | 3 | 0 | 0 | 1 |
 | logo | 65 | 65 | 0 | 0 | 0 | 0 |
-| all | 200 | 184 | 3 | 1 | 0 | 12 |
+| all | 200 | 186 | 4 | 1 | 0 | 9 |
 
-Verdict totals: manifest=11, missing=1, reachable=173, restricted=3, timeout=8, tls-error=4
+Verdict totals: manifest=11, missing=1, reachable=175, restricted=4, timeout=5, tls-error=4
 
 ## All probe results
 
@@ -127,7 +127,7 @@ Verdict totals: manifest=11, missing=1, reachable=173, restricted=3, timeout=8, 
 | site | `https://ahasatv.lk/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://athavantv.com/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://athavantv.com/live/new-stream.php?w=100%25&h=390` | 200 | reachable | HTTP only; content and playback not verified |
-| site | `https://channeleye.lk/rupavahini-live-webcast/` | — | timeout | 3 attempts |
+| site | `https://channeleye.lk/rupavahini-live-webcast/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://dammika.tulix.tv/iframe/plan1-a.php?s=slrc2&c=slrc2` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://gajatv.lk/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://goldfm.lk/` | 200 | reachable | HTTP only; content and playback not verified |
@@ -149,9 +149,9 @@ Verdict totals: manifest=11, missing=1, reachable=173, restricted=3, timeout=8, 
 | site | `https://sunfm.lk/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://swarnavahini.lk/` | 403 | restricted | possible geo/access restriction; location not inferred |
 | site | `https://talenttv.lk/` | 200 | reachable | HTTP only; content and playback not verified |
-| site | `https://tv.rupavahini.lk/rupavahini-live-webcast` | — | timeout | 3 attempts |
+| site | `https://tv.rupavahini.lk/rupavahini-live-webcast` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://tv1.lk/` | 200 | reachable | HTTP only; content and playback not verified |
-| site | `https://www.adaderana.lk/` | 200 | reachable | HTTP only; content and playback not verified |
+| site | `https://www.adaderana.lk/` | 403 | restricted | possible geo/access restriction; location not inferred |
 | site | `https://www.charanatv.lk/watch-live` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://www.derana.lk/live/index.php` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://www.hirunews.lk/` | 200 | reachable | HTTP only; content and playback not verified |
@@ -161,7 +161,7 @@ Verdict totals: manifest=11, missing=1, reachable=173, restricted=3, timeout=8, 
 | site | `https://www.jayatv.lk/live` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://www.newsfirst.lk/live` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://www.parliament.lk/en/parliament-live/chamber-live` | 200 | reachable | HTTP only; content and playback not verified |
-| site | `https://www.rupavahini.lk/` | — | timeout | 3 attempts |
+| site | `https://www.rupavahini.lk/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://www.shraddha.lk/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://www.thepapare.com/live/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://www.verbumtv.com/` | 200 | reachable | HTTP only; content and playback not verified |
