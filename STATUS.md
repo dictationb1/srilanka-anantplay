@@ -1,6 +1,6 @@
 # Sri Lanka source health
 
-Run timestamp: 2026-12-01T19:31:44+05:30 (Sri Lanka Time, UTC+05:30)
+Run timestamp: 2026-12-04T00:48:48+05:30 (Sri Lanka Time, UTC+05:30)
 
 Index: `https://raw.githubusercontent.com/dictationb1/srilanka-anantplay/main/index.json`
 
@@ -125,12 +125,12 @@ Verdict totals: manifest=11, missing=1, reachable=175, restricted=4, timeout=5, 
 | raw | `https://raw.githubusercontent.com/dictationb1/srilanka-anantplay/main/srilanka_language.m3u` | 200 | reachable | HTTP only; content and playback not verified |
 | raw | `https://raw.githubusercontent.com/dictationb1/srilanka-anantplay/main/srilanka_sites.json` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://ahasatv.lk/` | 200 | reachable | HTTP only; content and playback not verified |
-| site | `https://athavantv.com/` | 200 | reachable | HTTP only; content and playback not verified |
+| site | `https://athavantv.com/` | 200 | reachable | HTTP only; content and playback not verified; 2 attempts |
 | site | `https://athavantv.com/live/new-stream.php?w=100%25&h=390` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://channeleye.lk/rupavahini-live-webcast/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://dammika.tulix.tv/iframe/plan1-a.php?s=slrc2&c=slrc2` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://gajatv.lk/` | 200 | reachable | HTTP only; content and playback not verified |
-| site | `https://goldfm.lk/` | 200 | reachable | HTTP only; content and playback not verified |
+| site | `https://goldfm.lk/` | 200 | reachable | HTTP only; content and playback not verified; 2 attempts |
 | site | `https://ibctamil.com/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://itn.lk/live/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://lakhanda.lk/` | 200 | reachable | HTTP only; content and playback not verified |
