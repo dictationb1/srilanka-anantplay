@@ -1,15 +1,15 @@
 # Sri Lanka source health
 
-Run timestamp: 2026-12-07T05:23:17+05:30 (Sri Lanka Time, UTC+05:30)
+Run timestamp: 2026-12-07T11:29:05+05:30 (Sri Lanka Time, UTC+05:30)
 
 Index: `https://raw.githubusercontent.com/dictationb1/srilanka-anantplay/main/index.json`
 
 - Catalog channels / published site cards: **69 / 69**.
-- Published IPTV entries in **each** playlist: **17** across **14** channels.
-- Published IPTV manifests verified this run: **9** across **8** channels.
+- Published IPTV entries in **each** playlist: **18** across **15** channels.
+- Published IPTV manifests verified this run: **11** across **9** channels.
 - Primary site HTTP 200 responses: **68/69**; not a live-video playback test.
 - Unique probe targets by kind, URL and Referer: **200**.
-- Total direct IPTV channels in the **IPTV tab**: **14** (`srilanka_category.m3u` / `srilanka_language.m3u`).
+- Total direct IPTV channels in the **IPTV tab**: **15** (`srilanka_category.m3u` / `srilanka_language.m3u`).
 - Total official live TV channels in the **Home / Live Sites tab**: **69** (`srilanka_sites.json`).
 - Retained geo-restricted / timeout streams: **7** (listed below).
 
@@ -40,12 +40,12 @@ Results reflect the probing network only. HTTP 403/451 can indicate geo or other
 | Target | Attempts | HTTP 200 | HTTP 403/451 | HTTP 404/410 | Other HTTP | No HTTP |
 |---|---:|---:|---:|---:|---:|---:|
 | raw | 5 | 5 | 0 | 0 | 0 | 0 |
-| stream | 21 | 9 | 1 | 2 | 1 | 8 |
+| stream | 21 | 11 | 1 | 1 | 0 | 8 |
 | site | 109 | 105 | 3 | 0 | 0 | 1 |
 | logo | 65 | 65 | 0 | 0 | 0 | 0 |
-| all | 200 | 184 | 4 | 2 | 1 | 9 |
+| all | 200 | 186 | 4 | 1 | 0 | 9 |
 
-Verdict totals: dns-not-found=2, manifest=9, missing=2, other-http=1, reachable=175, restricted=4, timeout=5, tls-error=2
+Verdict totals: dns-not-found=2, manifest=11, missing=1, reachable=175, restricted=4, timeout=5, tls-error=2
 
 ## All probe results
 
@@ -239,7 +239,7 @@ Verdict totals: dns-not-found=2, manifest=9, missing=2, other-http=1, reachable=
 | stream | `https://edge3-moblive.yuppcdn.net/transhd2/smil:chtv05.smil/index.m3u8` | — | timeout | 3 attempts; published |
 | stream | `https://edge4-moblive.yuppcdn.net/trans1sd/smil:strtml19.smil/playlist.m3u8?dvr=` | — | timeout | 3 attempts; published |
 | stream | `https://g4wlkqqwl23a-hls-live.5centscdn.com/NDTVLANKA/1ff5fa54d14c3ff6c6bd3918bbb7db5d.sdp/playlist.m3u8` | — | tls-error | 3 attempts; not published |
-| stream | `https://jalworldiptv.vercel.app/iptv/imaitv/playlist.m3u8` | 429 | other-http | 3 attempts; published |
+| stream | `https://jalworldiptv.vercel.app/iptv/imaitv/playlist.m3u8` | 200 | manifest | published |
 | stream | `https://jk3lz8xklw79-hls-live.5centscdn.com/lpl/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8` | — | tls-error | 3 attempts; not published |
 | stream | `https://live.jayatv.lk/hls/stream.m3u8` | 200 | manifest | published |
 | stream | `https://mumbai-edge.smartplaytv.in/ShakthiTV/index.m3u8` | 200 | manifest | published |
@@ -249,5 +249,5 @@ Verdict totals: dns-not-found=2, manifest=9, missing=2, other-http=1, reachable=
 | stream | `https://rtmp01.voaplus.com/hls/6x6ik312qk4grfxocfcv.m3u8` | 200 | manifest | published |
 | stream | `https://stream.asiatvnet.com/1/live/master.m3u8` | — | dns-not-found | resolver reported name not found; retry from another network; published |
 | stream | `https://teledrama.ebc.lk/TTT/proxy.php` | 403 | restricted | possible geo/access restriction; location not inferred; published; Referer `https://swarnavahini.lk/` |
-| stream | `https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8` | 404 | missing | not published |
+| stream | `https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8` | 200 | manifest | published |
 | stream | `https://video-eu1.streamerr.co/hls/scb80244b91/live.m3u8` | 200 | manifest | published |
