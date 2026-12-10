@@ -1,12 +1,12 @@
 # Sri Lanka source health
 
-Run timestamp: 2026-12-10T07:49:15+05:30 (Sri Lanka Time, UTC+05:30)
+Run timestamp: 2026-12-11T03:25:37+05:30 (Sri Lanka Time, UTC+05:30)
 
 Index: `https://raw.githubusercontent.com/dictationb1/srilanka-anantplay/main/index.json`
 
 - Catalog channels / published site cards: **69 / 69**.
 - Published IPTV entries in **each** playlist: **18** across **15** channels.
-- Published IPTV manifests verified this run: **7** across **7** channels.
+- Published IPTV manifests verified this run: **6** across **6** channels.
 - Primary site HTTP 200 responses: **68/69**; not a live-video playback test.
 - Unique probe targets by kind, URL and Referer: **200**.
 - Total direct IPTV channels in the **IPTV tab**: **15** (`srilanka_category.m3u` / `srilanka_language.m3u`).
@@ -40,12 +40,12 @@ Results reflect the probing network only. HTTP 403/451 can indicate geo or other
 | Target | Attempts | HTTP 200 | HTTP 403/451 | HTTP 404/410 | Other HTTP | No HTTP |
 |---|---:|---:|---:|---:|---:|---:|
 | raw | 5 | 5 | 0 | 0 | 0 | 0 |
-| stream | 21 | 8 | 1 | 4 | 0 | 8 |
+| stream | 21 | 7 | 1 | 5 | 0 | 8 |
 | site | 109 | 105 | 3 | 0 | 0 | 1 |
 | logo | 65 | 65 | 0 | 0 | 0 | 0 |
-| all | 200 | 183 | 4 | 4 | 0 | 9 |
+| all | 200 | 182 | 4 | 5 | 0 | 9 |
 
-Verdict totals: dns-not-found=2, manifest=7, missing=4, non-hls=1, reachable=175, restricted=4, timeout=5, tls-error=2
+Verdict totals: dns-not-found=2, manifest=6, missing=5, non-hls=1, reachable=175, restricted=4, timeout=5, tls-error=2
 
 ## All probe results
 
@@ -243,7 +243,7 @@ Verdict totals: dns-not-found=2, manifest=7, missing=4, non-hls=1, reachable=175
 | stream | `https://jk3lz8xklw79-hls-live.5centscdn.com/lpl/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8` | — | tls-error | 3 attempts; not published |
 | stream | `https://live.jayatv.lk/hls/stream.m3u8` | 200 | manifest | published |
 | stream | `https://mumbai-edge.smartplaytv.in/ShakthiTV/index.m3u8` | 200 | manifest | published |
-| stream | `https://oj7lnxonyg82-hls-live.5centscdn.com/uks/24263a839810d2041a349baaeef36a79.sdp/playlist.m3u8` | 200 | manifest | published |
+| stream | `https://oj7lnxonyg82-hls-live.5centscdn.com/uks/24263a839810d2041a349baaeef36a79.sdp/playlist.m3u8` | 404 | missing | published |
 | stream | `https://rpn.bozztv.com/slrclive/slrc/slrclive/index.m3u8` | 404 | missing | published |
 | stream | `https://rpn.tulixcdn.com/slrclive/slrc/slrclive-mobile/index.m3u8` | 404 | missing | published |
 | stream | `https://rtmp01.voaplus.com/hls/6x6ik312qk4grfxocfcv.m3u8` | 200 | manifest | published |
