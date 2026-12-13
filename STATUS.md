@@ -1,6 +1,6 @@
 # Sri Lanka source health
 
-Run timestamp: 2026-12-12T14:39:14+05:30 (Sri Lanka Time, UTC+05:30)
+Run timestamp: 2026-12-13T09:22:28+05:30 (Sri Lanka Time, UTC+05:30)
 
 Index: `https://raw.githubusercontent.com/dictationb1/srilanka-anantplay/main/index.json`
 
@@ -41,11 +41,11 @@ Results reflect the probing network only. HTTP 403/451 can indicate geo or other
 |---|---:|---:|---:|---:|---:|---:|
 | raw | 5 | 5 | 0 | 0 | 0 | 0 |
 | stream | 21 | 11 | 1 | 1 | 0 | 8 |
-| site | 109 | 106 | 2 | 0 | 0 | 1 |
+| site | 109 | 105 | 3 | 0 | 0 | 1 |
 | logo | 65 | 65 | 0 | 0 | 0 | 0 |
-| all | 200 | 187 | 3 | 1 | 0 | 9 |
+| all | 200 | 186 | 4 | 1 | 0 | 9 |
 
-Verdict totals: dns-not-found=2, manifest=11, missing=1, reachable=176, restricted=3, timeout=5, tls-error=2
+Verdict totals: dns-not-found=2, manifest=11, missing=1, reachable=175, restricted=4, timeout=5, tls-error=2
 
 ## All probe results
 
@@ -130,11 +130,11 @@ Verdict totals: dns-not-found=2, manifest=11, missing=1, reachable=176, restrict
 | site | `https://goldfm.lk/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://ibctamil.com/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://itn.lk/live/` | 200 | reachable | HTTP only; content and playback not verified |
-| site | `https://lakhanda.lk/` | 200 | reachable | HTTP only; content and playback not verified |
+| site | `https://lakhanda.lk/` | 403 | restricted | possible geo/access restriction; location not inferred |
 | site | `https://lankasri.com/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://live.sirasatv.lk/` | 403 | restricted | possible geo/access restriction; location not inferred |
 | site | `https://nethfm.lk/` | 200 | reachable | HTTP only; content and playback not verified |
-| site | `https://nethratv.lk/rupavahini-live-webcast/` | 200 | reachable | HTTP only; content and playback not verified; 2 attempts |
+| site | `https://nethratv.lk/rupavahini-live-webcast/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://player.twitch.tv/?channel=charanatv_livestream` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://player.twitch.tv/?channel=newsfirstsl` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://rangirisrilanka.lk/tv/` | 200 | reachable | HTTP only; content and playback not verified |
@@ -144,11 +144,11 @@ Verdict totals: dns-not-found=2, manifest=11, missing=1, reachable=176, restrict
 | site | `https://siyathatv.lk/live/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://stream.asiatvnet.com/` | — | dns-not-found | resolver reported name not found; retry from another network |
 | site | `https://sunfm.lk/` | 200 | reachable | HTTP only; content and playback not verified |
-| site | `https://swarnavahini.lk/` | 200 | reachable | HTTP only; content and playback not verified |
+| site | `https://swarnavahini.lk/` | 403 | restricted | possible geo/access restriction; location not inferred |
 | site | `https://talenttv.lk/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://tv.rupavahini.lk/rupavahini-live-webcast` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://tv1.lk/` | 200 | reachable | HTTP only; content and playback not verified |
-| site | `https://www.adaderana.lk/` | 403 | restricted | possible geo/access restriction; location not inferred |
+| site | `https://www.adaderana.lk/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://www.charanatv.lk/watch-live` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://www.derana.lk/live/index.php` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://www.hirunews.lk/` | 200 | reachable | HTTP only; content and playback not verified |
