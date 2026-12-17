@@ -1,13 +1,13 @@
 # Sri Lanka source health
 
-Run timestamp: 2026-12-17T17:48:27+05:30 (Sri Lanka Time, UTC+05:30)
+Run timestamp: 2026-12-18T03:15:42+05:30 (Sri Lanka Time, UTC+05:30)
 
 Index: `https://raw.githubusercontent.com/dictationb1/srilanka-anantplay/main/index.json`
 
 - Catalog channels / published site cards: **69 / 69**.
 - Published IPTV entries in **each** playlist: **17** across **15** channels.
 - Published IPTV manifests verified this run: **10** across **9** channels.
-- Primary site HTTP 200 responses: **68/69**; not a live-video playback test.
+- Primary site HTTP 200 responses: **67/69**; not a live-video playback test.
 - Unique probe targets by kind, URL and Referer: **200**.
 - Total direct IPTV channels in the **IPTV tab**: **15** (`srilanka_category.m3u` / `srilanka_language.m3u`).
 - Total official live TV channels in the **Home / Live Sites tab**: **69** (`srilanka_sites.json`).
@@ -41,11 +41,11 @@ Results reflect the probing network only. HTTP 403/451 can indicate geo or other
 |---|---:|---:|---:|---:|---:|---:|
 | raw | 5 | 5 | 0 | 0 | 0 | 0 |
 | stream | 21 | 10 | 1 | 2 | 0 | 8 |
-| site | 109 | 102 | 3 | 0 | 3 | 1 |
+| site | 109 | 101 | 3 | 0 | 4 | 1 |
 | logo | 65 | 65 | 0 | 0 | 0 | 0 |
-| all | 200 | 182 | 4 | 2 | 3 | 9 |
+| all | 200 | 181 | 4 | 2 | 4 | 9 |
 
-Verdict totals: dns-not-found=2, manifest=10, missing=2, other-http=3, reachable=172, restricted=4, timeout=5, tls-error=2
+Verdict totals: dns-not-found=2, manifest=10, missing=2, other-http=4, reachable=171, restricted=4, timeout=5, tls-error=2
 
 ## All probe results
 
@@ -146,7 +146,7 @@ Verdict totals: dns-not-found=2, manifest=10, missing=2, other-http=3, reachable
 | site | `https://sunfm.lk/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://swarnavahini.lk/` | 403 | restricted | possible geo/access restriction; location not inferred |
 | site | `https://talenttv.lk/` | 200 | reachable | HTTP only; content and playback not verified |
-| site | `https://tv.rupavahini.lk/rupavahini-live-webcast` | 200 | reachable | HTTP only; content and playback not verified |
+| site | `https://tv.rupavahini.lk/rupavahini-live-webcast` | 521 | other-http |  |
 | site | `https://tv1.lk/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://www.adaderana.lk/` | 403 | restricted | possible geo/access restriction; location not inferred |
 | site | `https://www.charanatv.lk/watch-live` | 200 | reachable | HTTP only; content and playback not verified |
