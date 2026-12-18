@@ -1,6 +1,6 @@
 # Sri Lanka source health
 
-Run timestamp: 2026-12-18T22:54:36+05:30 (Sri Lanka Time, UTC+05:30)
+Run timestamp: 2026-12-19T03:03:48+05:30 (Sri Lanka Time, UTC+05:30)
 
 Index: `https://raw.githubusercontent.com/dictationb1/srilanka-anantplay/main/index.json`
 
@@ -25,7 +25,7 @@ These curated Sri Lankan feeds resolve, but this probe runner sits outside Sri L
 | Charana TV | `https://edge3-moblive.yuppcdn.net/transhd2/smil:chtv05.smil/index.m3u8` | — | timeout | SL Geo-Restricted / Timeout from US Runner (Retained) |
 | Shraddha TV | `https://edge3-moblive.yuppcdn.net/drm1/smil:shraddhatvdrm.smil/index.m3u8` | — | timeout | SL Geo-Restricted / Timeout from US Runner (Retained) |
 | Star Tamil | `https://edge4-moblive.yuppcdn.net/trans1sd/smil:strtml19.smil/playlist.m3u8?dvr=` | — | timeout | SL Geo-Restricted / Timeout from US Runner (Retained) |
-| Swarnavahini | `https://teledrama.ebc.lk/TTT/proxy.php` | — | timeout | SL Geo-Restricted / Timeout from US Runner (Retained) |
+| Swarnavahini | `https://teledrama.ebc.lk/TTT/proxy.php` | 403 | restricted | SL Geo-Restricted / Timeout from US Runner (Retained) |
 | The Buddhist TV | `https://edge3-moblive.yuppcdn.net/drm1/smil:thebuddhistdrm.smil/index.m3u8` | — | timeout | SL Geo-Restricted / Timeout from US Runner (Retained) |
 | Verbum TV | `https://edge3-moblive.yuppcdn.net/drm1/smil:verbumtvdrm.smil/index.m3u8` | — | timeout | SL Geo-Restricted / Timeout from US Runner (Retained) |
 
@@ -40,12 +40,12 @@ Results reflect the probing network only. HTTP 403/451 can indicate geo or other
 | Target | Attempts | HTTP 200 | HTTP 403/451 | HTTP 404/410 | Other HTTP | No HTTP |
 |---|---:|---:|---:|---:|---:|---:|
 | raw | 5 | 5 | 0 | 0 | 0 | 0 |
-| stream | 21 | 10 | 0 | 2 | 0 | 9 |
-| site | 109 | 103 | 3 | 0 | 2 | 1 |
+| stream | 21 | 10 | 1 | 2 | 0 | 8 |
+| site | 109 | 104 | 2 | 0 | 2 | 1 |
 | logo | 65 | 65 | 0 | 0 | 0 | 0 |
-| all | 200 | 183 | 3 | 2 | 2 | 10 |
+| all | 200 | 184 | 3 | 2 | 2 | 9 |
 
-Verdict totals: dns-not-found=2, manifest=10, missing=2, other-http=2, reachable=173, restricted=3, timeout=6, tls-error=2
+Verdict totals: dns-not-found=2, manifest=10, missing=2, other-http=2, reachable=174, restricted=3, timeout=5, tls-error=2
 
 ## All probe results
 
@@ -148,7 +148,7 @@ Verdict totals: dns-not-found=2, manifest=10, missing=2, other-http=2, reachable
 | site | `https://talenttv.lk/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://tv.rupavahini.lk/rupavahini-live-webcast` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://tv1.lk/` | 200 | reachable | HTTP only; content and playback not verified |
-| site | `https://www.adaderana.lk/` | 403 | restricted | possible geo/access restriction; location not inferred |
+| site | `https://www.adaderana.lk/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://www.charanatv.lk/watch-live` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://www.derana.lk/live/index.php` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://www.hirunews.lk/` | 200 | reachable | HTTP only; content and playback not verified |
@@ -248,6 +248,6 @@ Verdict totals: dns-not-found=2, manifest=10, missing=2, other-http=2, reachable
 | stream | `https://rpn.tulixcdn.com/slrclive/slrc/slrclive-mobile/index.m3u8` | 200 | manifest | published |
 | stream | `https://rtmp01.voaplus.com/hls/6x6ik312qk4grfxocfcv.m3u8` | 200 | manifest | published |
 | stream | `https://stream.asiatvnet.com/1/live/master.m3u8` | — | dns-not-found | resolver reported name not found; retry from another network; published |
-| stream | `https://teledrama.ebc.lk/TTT/proxy.php` | — | timeout | 3 attempts; published; Referer `https://swarnavahini.lk/` |
+| stream | `https://teledrama.ebc.lk/TTT/proxy.php` | 403 | restricted | possible geo/access restriction; location not inferred; published; Referer `https://swarnavahini.lk/` |
 | stream | `https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8` | 200 | manifest | published |
 | stream | `https://video-eu1.streamerr.co/hls/scb80244b91/live.m3u8` | 200 | manifest | published |
