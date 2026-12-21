@@ -1,15 +1,15 @@
 # Sri Lanka source health
 
-Run timestamp: 2026-12-21T02:33:09+05:30 (Sri Lanka Time, UTC+05:30)
+Run timestamp: 2026-12-21T09:19:14+05:30 (Sri Lanka Time, UTC+05:30)
 
 Index: `https://raw.githubusercontent.com/dictationb1/srilanka-anantplay/main/index.json`
 
 - Catalog channels / published site cards: **69 / 69**.
-- Published IPTV entries in **each** playlist: **16** across **14** channels.
-- Published IPTV manifests verified this run: **9** across **8** channels.
+- Published IPTV entries in **each** playlist: **17** across **15** channels.
+- Published IPTV manifests verified this run: **10** across **9** channels.
 - Primary site HTTP 200 responses: **68/69**; not a live-video playback test.
 - Unique probe targets by kind, URL and Referer: **200**.
-- Total direct IPTV channels in the **IPTV tab**: **14** (`srilanka_category.m3u` / `srilanka_language.m3u`).
+- Total direct IPTV channels in the **IPTV tab**: **15** (`srilanka_category.m3u` / `srilanka_language.m3u`).
 - Total official live TV channels in the **Home / Live Sites tab**: **69** (`srilanka_sites.json`).
 - Retained geo-restricted / timeout streams: **7** (listed below).
 
@@ -40,12 +40,12 @@ Results reflect the probing network only. HTTP 403/451 can indicate geo or other
 | Target | Attempts | HTTP 200 | HTTP 403/451 | HTTP 404/410 | Other HTTP | No HTTP |
 |---|---:|---:|---:|---:|---:|---:|
 | raw | 5 | 5 | 0 | 0 | 0 | 0 |
-| stream | 21 | 9 | 1 | 3 | 0 | 8 |
+| stream | 21 | 10 | 1 | 2 | 0 | 8 |
 | site | 109 | 103 | 3 | 0 | 2 | 1 |
 | logo | 65 | 65 | 0 | 0 | 0 | 0 |
-| all | 200 | 182 | 4 | 3 | 2 | 9 |
+| all | 200 | 183 | 4 | 2 | 2 | 9 |
 
-Verdict totals: dns-not-found=2, manifest=9, missing=3, other-http=2, reachable=173, restricted=4, timeout=5, tls-error=2
+Verdict totals: dns-not-found=2, manifest=10, missing=2, other-http=2, reachable=173, restricted=4, timeout=5, tls-error=2
 
 ## All probe results
 
@@ -230,7 +230,7 @@ Verdict totals: dns-not-found=2, manifest=9, missing=3, other-http=2, reachable=
 | site | `https://www.youtube.com/channel/UCwwBQhIa_bqhjC3OHAFOe-w/live` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://www.youtube.com/channel/UCyxbER1SNYJ7ENSdzV1fQ-A` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://www.youtube.com/channel/UCzbjAV5aqbJ790BcD3LkSJg/live` | 200 | reachable | HTTP only; content and playback not verified |
-| stream | `https://183.giatvcdn.com/ssh101/ssh101/imaitv/chunks.m3u8` | 404 | missing | not published |
+| stream | `https://183.giatvcdn.com/ssh101/ssh101/imaitv/chunks.m3u8` | 200 | manifest | published |
 | stream | `https://ahasatv.lk/live-stream/rewind-3600.m3u8` | 404 | missing | not published |
 | stream | `https://cast.talenttv.lk/hls/mcrlo1ygwpu8x4bj/index.m3u8` | 200 | manifest | published |
 | stream | `https://edge3-moblive.yuppcdn.net/drm1/smil:shraddhatvdrm.smil/index.m3u8` | — | timeout | 3 attempts; published |
