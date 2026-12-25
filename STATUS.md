@@ -1,6 +1,6 @@
 # Sri Lanka source health
 
-Run timestamp: 2026-12-25T03:58:19+05:30 (Sri Lanka Time, UTC+05:30)
+Run timestamp: 2026-12-25T09:59:27+05:30 (Sri Lanka Time, UTC+05:30)
 
 Index: `https://raw.githubusercontent.com/dictationb1/srilanka-anantplay/main/index.json`
 
@@ -116,10 +116,10 @@ Verdict totals: dns-not-found=2, manifest=10, missing=2, other-http=2, reachable
 | logo | `https://yt3.googleusercontent.com/ytc/AIdro_mtbLEtYJ7viUdTt34u08S_Td-T6TrlJ4bj4jOBFl5mkw=s900-c-k-c0x00ffffff-no-rj` | 200 | reachable | HTTP only; content and playback not verified |
 | logo | `https://yt3.googleusercontent.com/ytc/AIdro_nQjNKO7Ph75ILx8J9F4YNfOJ3VVf2WlNYl0FOYAt3_nutCiN_c5_w2KHRFi-8WgLsaTw=s900-c-k-c0x00ffffff-no-rj` | 200 | reachable | HTTP only; content and playback not verified |
 | logo | `https://yt3.googleusercontent.com/ytc/AIdro_nkhtRGKnWZXxeRBt3WTxz7DzLVIiPqXyEqIJMkri0=s900-c-k-c0x00ffffff-no-rj` | 200 | reachable | HTTP only; content and playback not verified |
-| raw | `https://raw.githubusercontent.com/dictationb1/srilanka-anantplay/main/index.json` | 200 | reachable | HTTP only; content and playback not verified; 3 attempts |
-| raw | `https://raw.githubusercontent.com/dictationb1/srilanka-anantplay/main/sources.txt` | 200 | reachable | HTTP only; content and playback not verified; 2 attempts |
-| raw | `https://raw.githubusercontent.com/dictationb1/srilanka-anantplay/main/srilanka_category.m3u` | 200 | reachable | HTTP only; content and playback not verified; 2 attempts |
-| raw | `https://raw.githubusercontent.com/dictationb1/srilanka-anantplay/main/srilanka_language.m3u` | 200 | reachable | HTTP only; content and playback not verified; 2 attempts |
+| raw | `https://raw.githubusercontent.com/dictationb1/srilanka-anantplay/main/index.json` | 200 | reachable | HTTP only; content and playback not verified |
+| raw | `https://raw.githubusercontent.com/dictationb1/srilanka-anantplay/main/sources.txt` | 200 | reachable | HTTP only; content and playback not verified |
+| raw | `https://raw.githubusercontent.com/dictationb1/srilanka-anantplay/main/srilanka_category.m3u` | 200 | reachable | HTTP only; content and playback not verified |
+| raw | `https://raw.githubusercontent.com/dictationb1/srilanka-anantplay/main/srilanka_language.m3u` | 200 | reachable | HTTP only; content and playback not verified |
 | raw | `https://raw.githubusercontent.com/dictationb1/srilanka-anantplay/main/srilanka_sites.json` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://ahasatv.lk/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://athavantv.com/` | 200 | reachable | HTTP only; content and playback not verified |
@@ -134,7 +134,7 @@ Verdict totals: dns-not-found=2, manifest=10, missing=2, other-http=2, reachable
 | site | `https://lankasri.com/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://live.sirasatv.lk/` | 403 | restricted | possible geo/access restriction; location not inferred |
 | site | `https://nethfm.lk/` | 200 | reachable | HTTP only; content and playback not verified |
-| site | `https://nethratv.lk/rupavahini-live-webcast/` | 523 | other-http |  |
+| site | `https://nethratv.lk/rupavahini-live-webcast/` | 523 | other-http | 2 attempts |
 | site | `https://player.twitch.tv/?channel=charanatv_livestream` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://player.twitch.tv/?channel=newsfirstsl` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://rangirisrilanka.lk/tv/` | 200 | reachable | HTTP only; content and playback not verified |
@@ -248,6 +248,6 @@ Verdict totals: dns-not-found=2, manifest=10, missing=2, other-http=2, reachable
 | stream | `https://rpn.tulixcdn.com/slrclive/slrc/slrclive-mobile/index.m3u8` | 200 | manifest | published |
 | stream | `https://rtmp01.voaplus.com/hls/6x6ik312qk4grfxocfcv.m3u8` | 200 | manifest | published |
 | stream | `https://stream.asiatvnet.com/1/live/master.m3u8` | — | dns-not-found | resolver reported name not found; retry from another network; published |
-| stream | `https://teledrama.ebc.lk/TTT/proxy.php` | 403 | restricted | possible geo/access restriction; location not inferred; published; Referer `https://swarnavahini.lk/` |
+| stream | `https://teledrama.ebc.lk/TTT/proxy.php` | 403 | restricted | possible geo/access restriction; location not inferred; 2 attempts; published; Referer `https://swarnavahini.lk/` |
 | stream | `https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8` | 200 | manifest | published |
 | stream | `https://video-eu1.streamerr.co/hls/scb80244b91/live.m3u8` | 200 | manifest | published |
