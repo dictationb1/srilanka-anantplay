@@ -32,7 +32,3 @@ https://mumbai-edge.smartplaytv.in/ShakthiTV/index.m3u8
 https://oj7lnxonyg82-hls-live.5centscdn.com/uks/24263a839810d2041a349baaeef36a79.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="StarTamilTelevision.lk@SD" tvg-name="Star Tamil" tvg-logo="https://i.imgur.com/fjHcr9z.jpg" group-title="Tamil",Star Tamil
 https://edge4-moblive.yuppcdn.net/trans1sd/smil:strtml19.smil/playlist.m3u8?dvr=
-#EXTINF:-1 tvg-id="ImaiTV.lk@SD" tvg-name="Imai TV" tvg-logo="https://i.imgur.com/9tODclu.png" group-title="Tamil",Imai TV
-https://183.giatvcdn.com/ssh101/ssh101/imaitv/chunks.m3u8
-#EXTINF:-1 tvg-id="ImaiTV.lk@SD" tvg-name="Imai TV" tvg-logo="https://i.imgur.com/9tODclu.png" group-title="Tamil",Imai TV (Mirror 1)
-https://jalworldiptv.vercel.app/iptv/imaitv/playlist.m3u8
