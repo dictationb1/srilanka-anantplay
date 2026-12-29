@@ -1,6 +1,6 @@
 # Sri Lanka source health
 
-Run timestamp: 2026-12-28T20:59:51+05:30 (Sri Lanka Time, UTC+05:30)
+Run timestamp: 2026-12-29T06:58:01+05:30 (Sri Lanka Time, UTC+05:30)
 
 Index: `https://raw.githubusercontent.com/dictationb1/srilanka-anantplay/main/index.json`
 
@@ -160,7 +160,7 @@ Verdict totals: dns-not-found=2, manifest=11, missing=1, other-http=2, reachable
 | site | `https://www.parliament.lk/en/parliament-live/chamber-live` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://www.rupavahini.lk/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://www.shraddha.lk/` | 200 | reachable | HTTP only; content and playback not verified |
-| site | `https://www.thepapare.com/live/` | 200 | reachable | HTTP only; content and playback not verified |
+| site | `https://www.thepapare.com/live/` | 200 | reachable | HTTP only; content and playback not verified; 2 attempts |
 | site | `https://www.verbumtv.com/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://www.youtube.com/@DANNEWSTV/live` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://www.youtube.com/@DanChannelsLive` | 200 | reachable | HTTP only; content and playback not verified |
@@ -248,6 +248,6 @@ Verdict totals: dns-not-found=2, manifest=11, missing=1, other-http=2, reachable
 | stream | `https://rpn.tulixcdn.com/slrclive/slrc/slrclive-mobile/index.m3u8` | 200 | manifest | published |
 | stream | `https://rtmp01.voaplus.com/hls/6x6ik312qk4grfxocfcv.m3u8` | 200 | manifest | published |
 | stream | `https://stream.asiatvnet.com/1/live/master.m3u8` | — | dns-not-found | resolver reported name not found; retry from another network; published |
-| stream | `https://teledrama.ebc.lk/TTT/proxy.php` | 403 | restricted | possible geo/access restriction; location not inferred; published; Referer `https://swarnavahini.lk/` |
+| stream | `https://teledrama.ebc.lk/TTT/proxy.php` | 403 | restricted | possible geo/access restriction; location not inferred; 2 attempts; published; Referer `https://swarnavahini.lk/` |
 | stream | `https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8` | 200 | manifest | published |
 | stream | `https://video-eu1.streamerr.co/hls/scb80244b91/live.m3u8` | 200 | manifest | published |
