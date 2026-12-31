@@ -1,12 +1,12 @@
 # Sri Lanka source health
 
-Run timestamp: 2026-12-31T04:44:50+05:30 (Sri Lanka Time, UTC+05:30)
+Run timestamp: 2026-12-31T10:23:47+05:30 (Sri Lanka Time, UTC+05:30)
 
 Index: `https://raw.githubusercontent.com/dictationb1/srilanka-anantplay/main/index.json`
 
 - Catalog channels / published site cards: **69 / 69**.
 - Published IPTV entries in **each** playlist: **18** across **15** channels.
-- Published IPTV manifests verified this run: **10** across **9** channels.
+- Published IPTV manifests verified this run: **11** across **9** channels.
 - Primary site HTTP 200 responses: **68/69**; not a live-video playback test.
 - Unique probe targets by kind, URL and Referer: **200**.
 - Total direct IPTV channels in the **IPTV tab**: **15** (`srilanka_category.m3u` / `srilanka_language.m3u`).
@@ -25,7 +25,7 @@ These curated Sri Lankan feeds resolve, but this probe runner sits outside Sri L
 | Charana TV | `https://edge3-moblive.yuppcdn.net/transhd2/smil:chtv05.smil/index.m3u8` | — | timeout | SL Geo-Restricted / Timeout from US Runner (Retained) |
 | Shraddha TV | `https://edge3-moblive.yuppcdn.net/drm1/smil:shraddhatvdrm.smil/index.m3u8` | — | timeout | SL Geo-Restricted / Timeout from US Runner (Retained) |
 | Star Tamil | `https://edge4-moblive.yuppcdn.net/trans1sd/smil:strtml19.smil/playlist.m3u8?dvr=` | — | timeout | SL Geo-Restricted / Timeout from US Runner (Retained) |
-| Swarnavahini | `https://teledrama.ebc.lk/TTT/proxy.php` | 403 | restricted | SL Geo-Restricted / Timeout from US Runner (Retained) |
+| Swarnavahini | `https://teledrama.ebc.lk/TTT/proxy.php` | — | timeout | SL Geo-Restricted / Timeout from US Runner (Retained) |
 | The Buddhist TV | `https://edge3-moblive.yuppcdn.net/drm1/smil:thebuddhistdrm.smil/index.m3u8` | — | timeout | SL Geo-Restricted / Timeout from US Runner (Retained) |
 | Verbum TV | `https://edge3-moblive.yuppcdn.net/drm1/smil:verbumtvdrm.smil/index.m3u8` | — | timeout | SL Geo-Restricted / Timeout from US Runner (Retained) |
 
@@ -40,12 +40,12 @@ Results reflect the probing network only. HTTP 403/451 can indicate geo or other
 | Target | Attempts | HTTP 200 | HTTP 403/451 | HTTP 404/410 | Other HTTP | No HTTP |
 |---|---:|---:|---:|---:|---:|---:|
 | raw | 5 | 5 | 0 | 0 | 0 | 0 |
-| stream | 21 | 10 | 1 | 1 | 1 | 8 |
-| site | 109 | 103 | 3 | 1 | 0 | 2 |
+| stream | 21 | 11 | 0 | 1 | 0 | 9 |
+| site | 109 | 104 | 3 | 0 | 0 | 2 |
 | logo | 65 | 65 | 0 | 0 | 0 | 0 |
-| all | 200 | 183 | 4 | 2 | 1 | 10 |
+| all | 200 | 185 | 3 | 1 | 0 | 11 |
 
-Verdict totals: dns-not-found=2, manifest=10, missing=2, other-http=1, reachable=173, restricted=4, timeout=5, tls-error=3
+Verdict totals: dns-not-found=2, manifest=11, missing=1, reachable=174, restricted=3, timeout=6, tls-error=3
 
 ## All probe results
 
@@ -124,7 +124,7 @@ Verdict totals: dns-not-found=2, manifest=10, missing=2, other-http=1, reachable
 | site | `https://ahasatv.lk/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://athavantv.com/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://athavantv.com/live/new-stream.php?w=100%25&h=390` | 200 | reachable | HTTP only; content and playback not verified |
-| site | `https://channeleye.lk/rupavahini-live-webcast/` | 404 | missing |  |
+| site | `https://channeleye.lk/rupavahini-live-webcast/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://dammika.tulix.tv/iframe/plan1-a.php?s=slrc2&c=slrc2` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://gajatv.lk/` | — | tls-error | 3 attempts |
 | site | `https://goldfm.lk/` | 200 | reachable | HTTP only; content and playback not verified |
@@ -239,7 +239,7 @@ Verdict totals: dns-not-found=2, manifest=10, missing=2, other-http=1, reachable
 | stream | `https://edge3-moblive.yuppcdn.net/transhd2/smil:chtv05.smil/index.m3u8` | — | timeout | 3 attempts; published |
 | stream | `https://edge4-moblive.yuppcdn.net/trans1sd/smil:strtml19.smil/playlist.m3u8?dvr=` | — | timeout | 3 attempts; published |
 | stream | `https://g4wlkqqwl23a-hls-live.5centscdn.com/NDTVLANKA/1ff5fa54d14c3ff6c6bd3918bbb7db5d.sdp/playlist.m3u8` | — | tls-error | 3 attempts; not published |
-| stream | `https://jalworldiptv.vercel.app/iptv/imaitv/playlist.m3u8` | 429 | other-http | 3 attempts; published |
+| stream | `https://jalworldiptv.vercel.app/iptv/imaitv/playlist.m3u8` | 200 | manifest | published |
 | stream | `https://jk3lz8xklw79-hls-live.5centscdn.com/lpl/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8` | — | tls-error | 3 attempts; not published |
 | stream | `https://live.jayatv.lk/hls/stream.m3u8` | 200 | manifest | published |
 | stream | `https://mumbai-edge.smartplaytv.in/ShakthiTV/index.m3u8` | 200 | manifest | published |
@@ -248,6 +248,6 @@ Verdict totals: dns-not-found=2, manifest=10, missing=2, other-http=1, reachable
 | stream | `https://rpn.tulixcdn.com/slrclive/slrc/slrclive-mobile/index.m3u8` | 200 | manifest | published |
 | stream | `https://rtmp01.voaplus.com/hls/6x6ik312qk4grfxocfcv.m3u8` | 200 | manifest | published |
 | stream | `https://stream.asiatvnet.com/1/live/master.m3u8` | — | dns-not-found | resolver reported name not found; retry from another network; published |
-| stream | `https://teledrama.ebc.lk/TTT/proxy.php` | 403 | restricted | possible geo/access restriction; location not inferred; published; Referer `https://swarnavahini.lk/` |
+| stream | `https://teledrama.ebc.lk/TTT/proxy.php` | — | timeout | 3 attempts; published; Referer `https://swarnavahini.lk/` |
 | stream | `https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8` | 200 | manifest | published |
 | stream | `https://video-eu1.streamerr.co/hls/scb80244b91/live.m3u8` | 200 | manifest | published |
