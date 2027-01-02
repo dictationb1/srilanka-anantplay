@@ -1,13 +1,13 @@
 # Sri Lanka source health
 
-Run timestamp: 2027-01-02T04:44:06+05:30 (Sri Lanka Time, UTC+05:30)
+Run timestamp: 2027-01-02T10:13:12+05:30 (Sri Lanka Time, UTC+05:30)
 
 Index: `https://raw.githubusercontent.com/dictationb1/srilanka-anantplay/main/index.json`
 
 - Catalog channels / published site cards: **69 / 69**.
 - Published IPTV entries in **each** playlist: **18** across **15** channels.
-- Published IPTV manifests verified this run: **9** across **8** channels.
-- Primary site HTTP 200 responses: **66/69**; not a live-video playback test.
+- Published IPTV manifests verified this run: **10** across **8** channels.
+- Primary site HTTP 200 responses: **67/69**; not a live-video playback test.
 - Unique probe targets by kind, URL and Referer: **200**.
 - Total direct IPTV channels in the **IPTV tab**: **15** (`srilanka_category.m3u` / `srilanka_language.m3u`).
 - Total official live TV channels in the **Home / Live Sites tab**: **69** (`srilanka_sites.json`).
@@ -40,12 +40,12 @@ Results reflect the probing network only. HTTP 403/451 can indicate geo or other
 | Target | Attempts | HTTP 200 | HTTP 403/451 | HTTP 404/410 | Other HTTP | No HTTP |
 |---|---:|---:|---:|---:|---:|---:|
 | raw | 5 | 5 | 0 | 0 | 0 | 0 |
-| stream | 21 | 9 | 1 | 1 | 2 | 8 |
-| site | 109 | 101 | 3 | 0 | 2 | 3 |
+| stream | 21 | 10 | 1 | 1 | 1 | 8 |
+| site | 109 | 103 | 3 | 0 | 1 | 2 |
 | logo | 65 | 65 | 0 | 0 | 0 | 0 |
-| all | 200 | 180 | 4 | 1 | 4 | 11 |
+| all | 200 | 183 | 4 | 1 | 2 | 10 |
 
-Verdict totals: dns-not-found=2, manifest=9, missing=1, other-http=4, reachable=171, restricted=4, timeout=6, tls-error=3
+Verdict totals: dns-not-found=2, manifest=10, missing=1, other-http=2, reachable=173, restricted=4, timeout=5, tls-error=3
 
 ## All probe results
 
@@ -122,7 +122,7 @@ Verdict totals: dns-not-found=2, manifest=9, missing=1, other-http=4, reachable=
 | raw | `https://raw.githubusercontent.com/dictationb1/srilanka-anantplay/main/srilanka_language.m3u` | 200 | reachable | HTTP only; content and playback not verified |
 | raw | `https://raw.githubusercontent.com/dictationb1/srilanka-anantplay/main/srilanka_sites.json` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://ahasatv.lk/` | 200 | reachable | HTTP only; content and playback not verified |
-| site | `https://athavantv.com/` | — | timeout | 3 attempts |
+| site | `https://athavantv.com/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://athavantv.com/live/new-stream.php?w=100%25&h=390` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://channeleye.lk/rupavahini-live-webcast/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://dammika.tulix.tv/iframe/plan1-a.php?s=slrc2&c=slrc2` | 200 | reachable | HTTP only; content and playback not verified |
@@ -160,7 +160,7 @@ Verdict totals: dns-not-found=2, manifest=9, missing=1, other-http=4, reachable=
 | site | `https://www.parliament.lk/en/parliament-live/chamber-live` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://www.rupavahini.lk/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://www.shraddha.lk/` | 200 | reachable | HTTP only; content and playback not verified |
-| site | `https://www.thepapare.com/live/` | 502 | other-http | 3 attempts |
+| site | `https://www.thepapare.com/live/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://www.verbumtv.com/` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://www.youtube.com/@DANNEWSTV/live` | 200 | reachable | HTTP only; content and playback not verified |
 | site | `https://www.youtube.com/@DanChannelsLive` | 200 | reachable | HTTP only; content and playback not verified |
@@ -239,7 +239,7 @@ Verdict totals: dns-not-found=2, manifest=9, missing=1, other-http=4, reachable=
 | stream | `https://edge3-moblive.yuppcdn.net/transhd2/smil:chtv05.smil/index.m3u8` | — | timeout | 3 attempts; published |
 | stream | `https://edge4-moblive.yuppcdn.net/trans1sd/smil:strtml19.smil/playlist.m3u8?dvr=` | — | timeout | 3 attempts; published |
 | stream | `https://g4wlkqqwl23a-hls-live.5centscdn.com/NDTVLANKA/1ff5fa54d14c3ff6c6bd3918bbb7db5d.sdp/playlist.m3u8` | — | tls-error | 3 attempts; not published |
-| stream | `https://jalworldiptv.vercel.app/iptv/imaitv/playlist.m3u8` | 429 | other-http | 3 attempts; published |
+| stream | `https://jalworldiptv.vercel.app/iptv/imaitv/playlist.m3u8` | 200 | manifest | published |
 | stream | `https://jk3lz8xklw79-hls-live.5centscdn.com/lpl/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8` | — | tls-error | 3 attempts; not published |
 | stream | `https://live.jayatv.lk/hls/stream.m3u8` | 530 | other-http | published |
 | stream | `https://mumbai-edge.smartplaytv.in/ShakthiTV/index.m3u8` | 200 | manifest | published |
